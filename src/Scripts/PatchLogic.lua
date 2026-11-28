@@ -4,9 +4,21 @@ modutil.mod.Path.Wrap("DoPatches", function(base)
 	local result = base()
 
 	if game.GameState ~= nil then
+		-- Prevent crashes for Chaos Trial saved loadouts
+		local restoreEquippedOphis = game.GameState.ModsNikkelMDraconFamiliarEquipped
+		if game.StoredGameState ~= nil then
+			if game.StoredGameState.ModsNikkelMDraconFamiliarEquipped then
+				game.StoredGameState.EquippedFamiliar = game.StoredGameState.EquippedFamiliar or
+						"ModsNikkelMHadesBiomesSnakeFamiliar"
+				game.StoredGameState.ModsNikkelMDraconFamiliarEquipped = nil
+			end
+			restoreEquippedOphis = restoreEquippedOphis or game.StoredGameState.ModsNikkelMDraconFamiliarTrialEquipped
+			game.StoredGameState.ModsNikkelMDraconFamiliarTrialEquipped = nil
+		end
+
 		-- Restore the familiar being equipped if the mod is enabled
 		-- Saving removes it from the GameState field to prevent crashes if the mod is uninstalled or disabled
-		if game.GameState.ModsNikkelMDraconFamiliarEquipped then
+		if restoreEquippedOphis then
 			-- If the player has since equipped another familiar, keep that instead of overwriting the choice
 			game.GameState.EquippedFamiliar = game.GameState.EquippedFamiliar or "ModsNikkelMHadesBiomesSnakeFamiliar"
 			-- Vanilla strips the traits from an active run if the mod is disabled
