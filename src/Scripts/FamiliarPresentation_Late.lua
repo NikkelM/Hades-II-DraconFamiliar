@@ -11,24 +11,34 @@ modutil.mod.Path.Context.Wrap.Static("FamiliarRecruitPresentation", function()
 end)
 
 modutil.mod.Path.Context.Wrap.Static("BiomeMapPresentation", function()
-	modutil.mod.Path.Wrap("SetAnimation", function(base, args)
+	modutil.mod.Path.Wrap("SetAngle", function(base, args)
 		local result = base(args)
 
-		if args.Name == "ModsNikkelMHadesBiomesSnakeFamiliar_MapMarker" then
+		if args.Ids ~= nil and #args.Ids == 2 and game.MapState.FamiliarUnit ~= nil and game.MapState.FamiliarUnit.MarkerIdleAnimation == "ModsNikkelMHadesBiomesSnakeFamiliar_MapMarker" then
+			local familiarId = args.Ids[2]
 			game.SetThingProperty({
-				DestinationId = args.DestinationId,
+				DestinationId = familiarId,
 				Property = "GrannyTexture",
 				Value = game.MapState.FamiliarUnit.MarkerTexture,
 			})
 			if game.MapState.FamiliarUnit.MarkerBaseModel ~= nil then
+				local angle = math.rad(args.Angle)
+				local modelAngle = math.atan2(2 * math.sin(angle), math.cos(angle))
+				local baseOffset = game.MapState.FamiliarUnit.MarkerBaseFacingOffset
 				local baseId = game.SpawnObstacle({
 					Name = "BlankObstacle3D",
 					Group = "Combat_Menu_TraitTray_Backing",
 					SortById = true,
-					DestinationId = args.DestinationId,
+					DestinationId = familiarId,
 					Attach = true,
+					OffsetX = baseOffset and baseOffset.X * math.cos(modelAngle),
+					OffsetY = baseOffset and -baseOffset.Y * math.sin(modelAngle),
 				})
-				game.SetThingProperty({ Property = "GrannyModel", Value = game.MapState.FamiliarUnit.MarkerBaseModel, DestinationId = baseId })
+				game.SetThingProperty({
+					Property = "GrannyModel",
+					Value = game.MapState.FamiliarUnit.MarkerBaseModel,
+					DestinationId = baseId
+				})
 				game.SetAnimation({ Name = game.MapState.FamiliarUnit.MarkerBaseAnimation, DestinationId = baseId })
 			end
 		end

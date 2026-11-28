@@ -95,7 +95,6 @@ local addAnimations = {
 		InheritFrom = "Enemy_DragonBurrower_Idle",
 		Scale = 2.3,
 		GrannyRotationX = 25,
-		OffsetX = 4,
 		OffsetZ = 22,
 		GrannyAnimationSpeed = 0,
 		Enable3DShadow = false,
