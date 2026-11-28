@@ -95,7 +95,10 @@ local addAnimations = {
 		InheritFrom = "Enemy_DragonBurrower_Idle",
 		Scale = 2.3,
 		GrannyRotationX = 25,
+		OffsetX = 4,
+		OffsetZ = 22,
 		GrannyAnimationSpeed = 0,
+		Enable3DShadow = false,
 		Loop = false,
 		HoldLastFrame = true,
 		CancelOnOwnerMove = false,
@@ -105,6 +108,23 @@ local addAnimations = {
 		Frames = {
 			{ Frame = 0,  FrameSpeed = 0 },
 			{ Frame = 93, FrameSpeed = 1 },
+		},
+	},
+	{
+		Name = "ModsNikkelMHadesBiomesSnakeFamiliar_MapMarkerBase",
+		GrannyModel = "CatMarker_Mesh",
+		GrannyAnimation = "MelMarker_Base_Idle_C_00",
+		Color = { Red = 0.72, Green = 1.0, Blue = 0.8 },
+		GrannyRotationX = 25,
+		GrannyAnimationSpeed = 0,
+		HoldLastFrame = true,
+		CancelOnOwnerMove = false,
+		Enable3DShadow = false,
+		VerticalMaskInModelSpace = true,
+		ReverseVerticalMaskInModelSpace = true,
+		-- Cut just above the wooden top so the mask does not remove its surface
+		Frames = {
+			{ Frame = 0, VerticalMask = 0.2 },
 		},
 	},
 }

@@ -20,6 +20,17 @@ modutil.mod.Path.Context.Wrap.Static("BiomeMapPresentation", function()
 				Property = "GrannyTexture",
 				Value = game.MapState.FamiliarUnit.MarkerTexture,
 			})
+			if game.MapState.FamiliarUnit.MarkerBaseModel ~= nil then
+				local baseId = game.SpawnObstacle({
+					Name = "BlankObstacle3D",
+					Group = "Combat_Menu_TraitTray_Backing",
+					SortById = true,
+					DestinationId = args.DestinationId,
+					Attach = true,
+				})
+				game.SetThingProperty({ Property = "GrannyModel", Value = game.MapState.FamiliarUnit.MarkerBaseModel, DestinationId = baseId })
+				game.SetAnimation({ Name = game.MapState.FamiliarUnit.MarkerBaseAnimation, DestinationId = baseId })
+			end
 		end
 
 		return result

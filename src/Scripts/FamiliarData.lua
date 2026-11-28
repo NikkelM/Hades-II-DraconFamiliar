@@ -245,6 +245,8 @@ local snakeFamiliarData = {
 		MarkerJumpAnimation = "ModsNikkelMHadesBiomesSnakeFamiliar_MapMarker",
 		MarkerModel = "Dracon_Mesh",
 		MarkerTexture = "ModsNikkelMHadesBiomesSnakeFamiliar/SnakeFamiliar_Color",
+		MarkerBaseModel = "CatMarker_Mesh",
+		MarkerBaseAnimation = "ModsNikkelMHadesBiomesSnakeFamiliar_MapMarkerBase",
 
 		-- Sounds
 		BurrowSound = "/SFX/Enemy Sounds/RangedBurrower/DraconSubmerge",
