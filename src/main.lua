@@ -48,6 +48,7 @@ local function on_ready()
 	import "Scripts/FamiliarCostumeData.lua"
 	import "Scripts/CosmeticsData.lua"
 	import "Scripts/CodexData.lua"
+	import "Scripts/DeathLoopData.lua"
 	import "Scripts/KeywordData.lua"
 	import "Scripts/NPCData.lua"
 	import "Scripts/ProjectileData.lua"
@@ -66,6 +67,7 @@ end
 local function on_ready_late()
 	-- Run on_ready_late to ensure ZJ has added its bounties
 	import "Scripts/BountyLogic.lua"
+
 	import "Scripts/FamiliarLogic_Late.lua"
 	import "Scripts/FamiliarPresentation_Late.lua"
 	import "Scripts/SaveLogic_Late.lua"
