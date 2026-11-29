@@ -38,7 +38,7 @@ modutil.mod.Path.Wrap("DoPatches", function(base)
 		end
 
 		local zagreusJourney = rom.mods["NikkelM-Zagreus_Journey"]
-		local zagreusJourneyEnabled = zagreusJourney and zagreusJourney.IsModEnabledAndInstallationValid()
+		local zagreusJourneyEnabled = mod.IsZagreusJourneyActive()
 		-- Automatically unlock SnakeFamiliar if ZJ is installed and has the cheat config enabled, or if ZJ is not installed and the familiar incantation was already performed
 		if (zagreusJourneyEnabled and zagreusJourney.GetModConfigValueByLeafKey("z_UnlockAllKeepsakesAndCompanions")) or (not zagreusJourneyEnabled and game.GameState.WorldUpgrades.WorldUpgradeFamiliarPoints) then
 			game.GameState.FamiliarsUnlocked.ModsNikkelMHadesBiomesSnakeFamiliar = true

@@ -1,3 +1,8 @@
+function mod.IsZagreusJourneyActive()
+	local zagreusJourney = rom.mods["NikkelM-Zagreus_Journey"]
+	return zagreusJourney ~= nil and zagreusJourney.IsModEnabledAndInstallationValid()
+end
+
 local newNamedRequirements = {
 	ModsNikkelMHadesBiomes_SnakeFamiliarReadyToRecruit = {
 		{
@@ -16,6 +21,11 @@ local newNamedRequirements = {
 		{
 			Path = { "GameState", "FamiliarUpgrades" },
 			HasAll = game.GameData.AllSnakeFamiliarUpgrades,
+		},
+	},
+	ModsNikkelMDraconFamiliar_ZagreusJourneyActive = {
+		{
+			FunctionName = _PLUGIN.guid .. "." .. "IsZagreusJourneyActive",
 		},
 	},
 }

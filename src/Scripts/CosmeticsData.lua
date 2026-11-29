@@ -61,6 +61,16 @@ CosmeticsAPI.RegisterCosmetic({
 	AnimationScale = 2,
 	GameStateRequirements = {
 		NamedRequirements = { "ModsNikkelMHadesBiomes_HasAllSnakeUpgrades", "T4Cosmetic" },
+		OrRequirements = {
+			{
+				{
+					PathTrue = { "GameState", "WorldUpgradesAdded", "ModsNikkelMHadesBiomesUnlockCosmeticsIncantation" }
+				},
+			},
+			{
+				NamedRequirementsFalse = { "ModsNikkelMDraconFamiliar_ZagreusJourneyActive" },
+			},
+		},
 	},
 	AlwaysRevealImmediately = true,
 	Cost = {
