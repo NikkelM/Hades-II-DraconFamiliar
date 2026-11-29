@@ -38,7 +38,13 @@ modutil.mod.Path.Wrap("DoPatches", function(base)
 		end
 
 		local zagreusJourney = rom.mods["NikkelM-Zagreus_Journey"]
-		if zagreusJourney and zagreusJourney.IsModEnabledAndInstallationValid() then
+		local zagreusJourneyEnabled = zagreusJourney and zagreusJourney.IsModEnabledAndInstallationValid()
+		-- Automatically unlock SnakeFamiliar if ZJ is installed and has the cheat config enabled, or if ZJ is not installed and the familiar incantation was already performed
+		if (zagreusJourneyEnabled and zagreusJourney.GetModConfigValueByLeafKey("z_UnlockAllKeepsakesAndCompanions")) or (not zagreusJourneyEnabled and game.GameState.WorldUpgrades.WorldUpgradeFamiliarPoints) then
+			game.GameState.FamiliarsUnlocked.ModsNikkelMHadesBiomesSnakeFamiliar = true
+		end
+
+		if zagreusJourneyEnabled then
 			game.WorldUpgradeData.ModsNikkelMHadesBiomes_FamiliarCostume_SnakeDelphic.Cost = {
 				CosmeticsPoints = 1800,
 				ModsNikkelMHadesBiomes_BossResourceElysium = 2,
@@ -66,8 +72,6 @@ modutil.mod.Path.Wrap("DoPatches", function(base)
 				})
 				familiarQuestRequirementsAdded = true
 			end
-		elseif game.GameState.WorldUpgrades.WorldUpgradeFamiliarPoints then
-			game.GameState.FamiliarsUnlocked["ModsNikkelMHadesBiomesSnakeFamiliar"] = true
 		end
 	end
 
