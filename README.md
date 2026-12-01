@@ -17,27 +17,27 @@ Ophis also has five alternate forms created by community artist @burn:
   <tr>
     <td align="center">
       Familiar<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake01.png" width="110" height="110" alt="Familiar icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake01.png" width="110" height="110" alt="Familiar icon">
     </td>
     <td align="center">
       Delphic<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake02.png" width="110" height="110" alt="Delphic icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake02.png" width="110" height="110" alt="Delphic icon">
     </td>
     <td align="center">
       Puppet<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake03.png" width="110" height="110" alt="Puppet icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake03.png" width="110" height="110" alt="Puppet icon">
     </td>
     <td align="center">
       Regal<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake05.png" width="110" height="110" alt="Regal icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake05.png" width="110" height="110" alt="Regal icon">
     </td>
     <td align="center">
       Lernaean<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake04.png" width="110" height="110" alt="Lernaean icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake04.png" width="110" height="110" alt="Lernaean icon">
     </td>
     <td align="center">
       Nightmarish<br>
-      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/1080p/NikkelM-Dracon_FamiliarCrossroads/GUIModded/Screens/FamiliarIcons/skin_snake06.png" width="110" height="110" alt="Nightmarish icon">
+      <img src="https://github.com/NikkelM/Hades-II-DraconFamiliar/raw/main/development/Packages/NikkelM-Dracon_FamiliarCrossroads_source/GUIModded/Screens/FamiliarIcons/skin_snake06.png" width="110" height="110" alt="Nightmarish icon">
     </td>
   </tr>
 </table>
