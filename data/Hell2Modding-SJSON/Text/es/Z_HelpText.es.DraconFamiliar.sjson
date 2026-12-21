@@ -1,21 +1,21 @@
 {
   lang = "es"
   Texts = [
-    // {
-    //   Id = "ModsNikkelMHadesBiomesSnakeFamiliar"
-    //   DisplayName = "Ophis"
-    // }
-    // {
-    //   Id = "SnakeFamiliarVenom"
-    //   InheritFrom = "BaseTooltip"
-    //   DisplayName = "Venom"
-    //   Description = "{#ItalicBoldFormat}{$Keywords.Status}: {#Prev}Afflicted foes are slowed and take continuous damage. Venom damage can stack while a foe is still afflicted."
-    // }
-    // {
-    //   Id = "ModsNikkelMHadesBiomesGoldenUrnIcon"
-    //   InheritFrom = "BaseTooltip"
-    //   DisplayName = "{!Icons.ModsNikkelMHadesBiomesGoldenUrnIconNoTooltip} Golden Urns"
-    //   Description = "Containers holding valuable coin that have a chance to be found throughout the Underworld, Surface and Nightmare Realm."
-    // }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeFamiliar"
+       DisplayName = "Ophis"
+    }
+    {
+       Id = "SnakeFamiliarVenom"
+       InheritFrom = "BaseTooltip"
+       DisplayName = "Veneno"
+       Description = "{#ItalicBoldFormat}{$Keywords.Status}: {#Prev}Los enemigos afectados se mueven más despacio y sufren daño periódico. El daño por veneno se puede acumular mientras el enemigo sigue adectado."
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesGoldenUrnIcon"
+       InheritFrom = "BaseTooltip"
+       DisplayName = "{!Icons.ModsNikkelMHadesBiomesGoldenUrnIconNoTooltip} Urnas con oro"
+       Description = "Contenedores que albergan monedas que se pueden encontrar a lo largo del Inframundo, la Superficie y el Reino de las Pesadillas."
+    }
   ]
 }
