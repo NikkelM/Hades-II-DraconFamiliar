@@ -22,22 +22,22 @@
     {
        Id = "ModsNikkelMHadesBiomesSnakeBloodBond"
        DisplayName = "Vínculo Sangriento"
-       Description = "Mientras estéis juntas, recibes {#UpgradeFormat}-{$TooltipData.ExtractData.DamageResistance}% {#Prev}de daño."
+       Description = "Mientras estéis juntos, recibes {#UpgradeFormat}-{$TooltipData.ExtractData.DamageResistance}% {#Prev}de daño."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeBloodBond_Upgrade"
        InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond"
-       Description = "Mientras estéis juntas, recibes {#OldFormat}-{$TooltipData.Old.ExtractData.DamageResistance}%{#Prev}{!Icons.RightArrow}{#UpgradeFormat}-{$TooltipData.New.ExtractData.DamageResistance}% {#Prev}de daño."
+       Description = "Mientras estéis juntos, recibes {#OldFormat}-{$TooltipData.Old.ExtractData.DamageResistance}%{#Prev}{!Icons.RightArrow}{#UpgradeFormat}-{$TooltipData.New.ExtractData.DamageResistance}% {#Prev}de daño."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeProsperousBond"
        DisplayName = "Vínculo Prospero"
-       Description = "Mientras estéis juntas, cualquier {!Icons.Currency} que ganas vale {#AltUpgradeFormat}{$TooltipData.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
+       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganas vale {#AltUpgradeFormat}{$TooltipData.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeProsperousBond_Upgrade"
        InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond"
-       Description = "Mientras estéis juntas, cualquier {!Icons.Currency} que ganas vale {#OldFormat}{$TooltipData.Old.ExtractData.MoneyRewardIncrease:P}{#Prev}{!Icons.RightArrow}{#AltUpgradeFormat}{$TooltipData.New.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
+       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganas vale {#OldFormat}{$TooltipData.Old.ExtractData.MoneyRewardIncrease:P}{#Prev}{!Icons.RightArrow}{#AltUpgradeFormat}{$TooltipData.New.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeToxicBond"
