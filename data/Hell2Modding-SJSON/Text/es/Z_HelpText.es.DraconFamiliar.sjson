@@ -9,7 +9,7 @@
        Id = "SnakeFamiliarVenom"
        InheritFrom = "BaseTooltip"
        DisplayName = "Veneno"
-       Description = "{#ItalicBoldFormat}{$Keywords.Status}: {#Prev}Los enemigos afectados se mueven más despacio y sufren daño periódico. El daño por veneno se puede acumular mientras el enemigo sigue adectado."
+       Description = "{#ItalicBoldFormat}{$Keywords.Status}: {#Prev}Los enemigos afectados se mueven más despacio y sufren daño periódicamente. El daño por veneno se puede acumular mientras el enemigo sigue afectado."
     }
     {
        Id = "ModsNikkelMHadesBiomesGoldenUrnIcon"
