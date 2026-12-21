@@ -1,14 +1,14 @@
 {
   lang = "es"
   Texts = [
-    // {
-    //   Id = "ModsNikkelMHadesBiomes_CodexData_Ophis_01"
-    //   InheritFrom = "BaseCodexEntry"
-    //   DisplayName = """
-    //     {#CodexItalicFormat}Descending into that Nightmare Realm that is your family's past you have encountered many strange creatures; this dracon being one of the more surprising ones.
-    //
-    //     {#CodexItalicFormat}While you know its type to be rather aggressive usually, this particular one has taken a liking to you it seems.
-    //   """
-    // }
+    {
+       Id = "ModsNikkelMHadesBiomes_CodexData_Ophis_01"
+       InheritFrom = "BaseCodexEntry"
+       DisplayName = """
+         {#CodexItalicFormat}Descendiendo en aquel Reiono de las Pesadillas que representa el pasado de tu familia te encontraste con muchas criaturas extrañas, uno de los más sorprendentes siendo este dracón.
+    
+         {#CodexItalicFormat}Aunque sabes que los de su tipo suelen ser agresivos, este parece haberte agarrado cariño.
+      """
+    }
   ]
 }
