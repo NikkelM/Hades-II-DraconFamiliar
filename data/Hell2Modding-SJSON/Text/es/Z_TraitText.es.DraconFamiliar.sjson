@@ -5,7 +5,7 @@
        Id = "ModsNikkelMHadesBiomesSnakeDamageResistanceBonus"
        InheritFrom = "BaseBoonMultiline"
        DisplayName = "Ophis"
-       Description = "Cada cierto tiempo sale del suelo y dispara una rafaga de dardos {$Keywords.SnakeFamiliarVenom}. cada golpe añade {#BoldFormat}{$TooltipData.ExtractData.VenomDamagePerHit} {#Prev}de daño a cada marca de {$Keywords.SnakeFamiliarVenom} y ralentiza al enemigo por {#BoldFormat}{$TooltipData.ExtractData.VenomDuration} {#Prev}Segundos. Cuando sales de una estancia, rompe todas las [Golden Urns]{$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} y recoge su contenido."
+       Description = "Cada cierto tiempo sale del suelo y dispara una rafaga de dardos {$Keywords.SnakeFamiliarVenom}. cada golpe añade {#BoldFormat}{$TooltipData.ExtractData.VenomDamagePerHit} {#Prev}de daño a cada marca de {$Keywords.SnakeFamiliarVenom} y ralentiza al enemigo por {#BoldFormat}{$TooltipData.ExtractData.VenomDuration} {#Prev}Segundos. Cuando sales de una estancia, rompes todas las [Golden Urns]{$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} y recoge su contenido."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeDamageTakenStatLine"
