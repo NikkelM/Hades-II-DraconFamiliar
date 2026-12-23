@@ -155,6 +155,16 @@ function mod.SnakeFamiliarSpecialInteractLockedInRun(familiar)
 	game.thread(mod.SnakeFamiliarFledPresentation, familiar)
 	game.wait(1.25)
 	RemoveInputBlock({ Name = blockName })
+
+	-- To unlock the room if Ophis is blocking it in the run
+	local requiredObjects = game.MapState.RoomRequiredObjects
+	if requiredObjects[familiar.ObjectId] == familiar then
+		requiredObjects[familiar.ObjectId] = nil
+		local currentRun = game.CurrentRun
+		if game.CheckRoomExitsReady(currentRun.CurrentRoom) then
+			game.UnlockRoomExits(currentRun, currentRun.CurrentRoom)
+		end
+	end
 end
 
 function mod.SnakeFamiliarSpecialInteractUnlockedInHub(familiar)

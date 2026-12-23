@@ -146,6 +146,25 @@ local snakeFamiliarData = {
 				},
 			},
 			{
+				FunctionName = "OverwriteSelf",
+				Args = {
+					RequiredRoomInteraction = true,
+					BlockExitText = "ExitBlockedByNPC",
+				},
+				GameStateRequirements = {
+					{
+						Path = { "CurrentRun", "CurrentRoom", "Name" },
+						IsAny = { "D_Reprieve01" },
+					},
+					{
+						PathFalse = { "GameState", "FamiliarsUnlocked", "ModsNikkelMHadesBiomesSnakeFamiliar" },
+					},
+					{
+						PathFalse = { "GameState", "SpecialInteractRecord", "ModsNikkelMHadesBiomesSnakeFamiliar" },
+					},
+				},
+			},
+			{
 				-- Ophis not fully upgraded
 				FunctionName = "OverwriteSelf",
 				Args = {
