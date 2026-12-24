@@ -5,9 +5,9 @@
        Id = "ModsNikkelMHadesBiomes_CodexData_Ophis_01"
        InheritFrom = "BaseCodexEntry"
        DisplayName = """
-         {#CodexItalicFormat}Descendiendo en aquel Reino de las Pesadillas que representa el pasado de tu familia te encontraste con toda clase de criaturas extrañas, uno de los más sorprendentes siendo este dracón.
-    
-         {#CodexItalicFormat}Aunque sabes que los de su tipo suelen ser agresivos, este parece haberte agarrado cariño.
+         {#CodexItalicFormat}En tu descenso al Reino de las Pesadillas que es el pasado de tu familia, te has encontrado con toda clase de criaturas extrañas. Una de las más sorprendentes es este draco.
+
+         {#CodexItalicFormat}Aunque sabes que los de su especie suelen ser bastante agresivos, este parece haberte cogido cariño.
       """
     }
   ]
