@@ -52,7 +52,8 @@ Ophis also has five alternate forms created by community artist @burn:
 
 ## Contributors
 
-- @burn on [Discord](https://discord.gg/KuMbyrN), 
+- @burn on [Discord](https://discord.gg/KuMbyrN)
+- [Víctor Viu](https://www.reddit.com/user/Tough_Passion_1603/) on Reddit for the Spanish localization
 
 ### Contribute Yourself!
 
