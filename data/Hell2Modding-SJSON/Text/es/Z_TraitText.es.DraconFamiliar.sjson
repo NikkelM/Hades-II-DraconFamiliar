@@ -5,7 +5,7 @@
        Id = "ModsNikkelMHadesBiomesSnakeDamageResistanceBonus"
        InheritFrom = "BaseBoonMultiline"
        DisplayName = "Ophis"
-       Description = "Cada cierto tiempo sale del suelo y dispara una rafaga de dardos {$Keywords.SnakeFamiliarVenom}. cada golpe añade {#BoldFormat}{$TooltipData.ExtractData.VenomDamagePerHit} {#Prev}de daño a cada marca de {$Keywords.SnakeFamiliarVenom} y ralentiza al enemigo por {#BoldFormat}{$TooltipData.ExtractData.VenomDuration} {#Prev}Segundos. Cuando sales de una estancia, rompe todas las [Golden Urns]{$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} y recoge su contenido."
+       Description = "Cada cierto tiempo sale del suelo y dispara una ráfaga de dardos de {$Keywords.SnakeFamiliarVenom}. Cada golpe aumenta en {#BoldFormat}{$TooltipData.ExtractData.VenomDamagePerHit} {#Prev}el daño periódico del {$Keywords.SnakeFamiliarVenom} y ralentiza al enemigo durante {#BoldFormat}{$TooltipData.ExtractData.VenomDuration} s{#Prev}."
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeDamageTakenStatLine"
@@ -25,29 +25,77 @@
        Description = "Mientras estéis juntos, recibes {#UpgradeFormat}-{$TooltipData.ExtractData.DamageResistance}% {#Prev}de daño."
     }
     {
+       Id = "ModsNikkelMHadesBiomesSnakeBloodBond2"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeBloodBond3"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond"
+    }
+    {
        Id = "ModsNikkelMHadesBiomesSnakeBloodBond_Upgrade"
        InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond"
        Description = "Mientras estéis juntos, recibes {#OldFormat}-{$TooltipData.Old.ExtractData.DamageResistance}%{#Prev}{!Icons.RightArrow}{#UpgradeFormat}-{$TooltipData.New.ExtractData.DamageResistance}% {#Prev}de daño."
     }
     {
+       Id = "ModsNikkelMHadesBiomesSnakeBloodBond2_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond_Upgrade"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeBloodBond3_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeBloodBond_Upgrade"
+    }
+    {
        Id = "ModsNikkelMHadesBiomesSnakeProsperousBond"
-       DisplayName = "Vínculo Prospero"
-       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganas vale {#AltUpgradeFormat}{$TooltipData.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
+       DisplayName = "Vínculo Próspero"
+       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganes vale {#AltUpgradeFormat}{$TooltipData.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharte de una {$Keywords.RoomAlt}, rompes automáticamente todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} y recoges su contenido."
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeProsperousBond2"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeProsperousBond3"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond"
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeProsperousBond_Upgrade"
        InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond"
-       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganas vale {#OldFormat}{$TooltipData.Old.ExtractData.MoneyRewardIncrease:P}{#Prev}{!Icons.RightArrow}{#AltUpgradeFormat}{$TooltipData.New.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharse de una {$Keywords.RoomAlt}, rompes todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} automaticamente y recoges su contenido."
+       Description = "Mientras estéis juntos, cualquier {!Icons.Currency} que ganes vale {#OldFormat}{$TooltipData.Old.ExtractData.MoneyRewardIncrease:P}{#Prev}{!Icons.RightArrow}{#AltUpgradeFormat}{$TooltipData.New.ExtractData.MoneyRewardIncrease:P}{#Prev}. Al marcharte de una {$Keywords.RoomAlt}, rompes automáticamente todas las {$Keywords.ModsNikkelMHadesBiomesGoldenUrnIcon} y recoges su contenido."
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeProsperousBond2_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond_Upgrade"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeProsperousBond3_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeProsperousBond_Upgrade"
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeToxicBond"
        DisplayName = "Vínculo Tóxico"
-       Description = "{$Keywords.ModsNikkelMHadesBiomesSnakeFamiliar} dispara una rafaga de dardos {$Keywords.SnakeFamiliarVenom} que aplican {#UpgradeFormat}{$TooltipData.ExtractData.VenomStacksPerHit} {#Prev}cargas de daño por golpe y ralentiza a los enemigos por {#UpgradeFormat}{$TooltipData.ExtractData.VenomDuration} {#Prev}Segundos."
+       Description = "{$Keywords.ModsNikkelMHadesBiomesSnakeFamiliar} dispara una ráfaga de dardos de {$Keywords.SnakeFamiliarVenom} que aplican {#UpgradeFormat}{$TooltipData.ExtractData.VenomStacksPerHit} {#Prev}cargas de daño por golpe y ralentizan a los enemigos durante {#UpgradeFormat}{$TooltipData.ExtractData.VenomDuration} s{#Prev}."
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeToxicBond2"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeToxicBond"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeToxicBond3"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeToxicBond"
     }
     {
        Id = "ModsNikkelMHadesBiomesSnakeToxicBond_Upgrade"
        InheritFrom = "ModsNikkelMHadesBiomesSnakeToxicBond"
-       Description = "{$Keywords.ModsNikkelMHadesBiomesSnakeFamiliar} dispara una rafaga de dardos {$Keywords.SnakeFamiliarVenom} que aplican {#OldFormat}{$TooltipData.Old.ExtractData.VenomStacksPerHit}{#Prev}{!Icons.RightArrow}{#UpgradeFormat}{$TooltipData.New.ExtractData.VenomStacksPerHit} {#Prev}marcas de daño por golpe y ralentiza a los enemigos por {#OldFormat}{$TooltipData.Old.ExtractData.VenomDuration}{#Prev}{!Icons.RightArrow}{#UpgradeFormat}{$TooltipData.New.ExtractData.VenomDuration} {#Prev}Segundos."
+       Description = "{$Keywords.ModsNikkelMHadesBiomesSnakeFamiliar} dispara una ráfaga de dardos de {$Keywords.SnakeFamiliarVenom} que aplican {#OldFormat}{$TooltipData.Old.ExtractData.VenomStacksPerHit}{#Prev}{!Icons.RightArrow}{#UpgradeFormat}{$TooltipData.New.ExtractData.VenomStacksPerHit} {#Prev}cargas de daño por golpe y ralentizan a los enemigos durante {#OldFormat}{$TooltipData.Old.ExtractData.VenomDuration}{#Prev}{!Icons.RightArrow}{#UpgradeFormat}{$TooltipData.New.ExtractData.VenomDuration} s{#Prev}."
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeToxicBond2_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeToxicBond_Upgrade"
+    }
+    {
+       Id = "ModsNikkelMHadesBiomesSnakeToxicBond3_Upgrade"
+       InheritFrom = "ModsNikkelMHadesBiomesSnakeToxicBond_Upgrade"
     }
   ]
 }
