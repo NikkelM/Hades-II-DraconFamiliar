@@ -13,6 +13,12 @@
     //   DisplayName = "{!Icons.Bullet}{#PropertyFormat}Damage Taken:"
     //   Description = "{#UpgradeFormat}-{$TooltipData.ExtractData.DamageResistance}%{#Prev}"
     // }
+    // This block needs no translation - simply uncomment it after translating the entry above
+    // {
+    //   Id = "ModsNikkelMHadesBiomesSnakeDamageTakenStatLine_Circe"
+    //   InheritFrom = "ModsNikkelMHadesBiomesSnakeDamageTakenStatLine"
+    //   Description = "{#OldFormat}-{$TooltipData.Old.ExtractData.DamageResistance}%{#Prev}{!Icons.RightArrow}{#UpgradeFormat}-{$TooltipData.New.ExtractData.DamageResistance}%{#Prev}"
+    // }
     // {
     //   Id = "ModsNikkelMHadesBiomesSnakeGoldEarnedStatLine"
     //   InheritFrom = "BaseStatLine"

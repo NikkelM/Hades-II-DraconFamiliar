@@ -318,8 +318,8 @@ local traits = {
 			"ModsNikkelMHadesBiomesSnakeDamageTakenStatLine",
 			"ModsNikkelMHadesBiomesSnakeGoldEarnedStatLine",
 		},
-		-- TODO: Test
 		CirceBonusStacks = 2,
+		CirceStatLine = "ModsNikkelMHadesBiomesSnakeDamageTakenStatLine_Circe",
 		AddIncomingDamageModifiers = {
 			HealthOnly = true,
 			NonTrapDamageTakenMultiplier = {

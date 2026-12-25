@@ -3,6 +3,7 @@
 ## v1.1.0
 
 <!--Releasenotes start-->
+- Fixed: Placeholder text shows on Circe's "Primal Psychic Connection" boon.
 - Added Spanish localization by [Víctor Viu](https://www.reddit.com/user/Tough_Passion_1603/) on Reddit.
 <!--Releasenotes end-->
 
