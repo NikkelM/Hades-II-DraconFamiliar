@@ -4,7 +4,7 @@ CosmeticsAPI.RegisterCosmetic({
 		-- de = "Charm, Serpentine",
 		-- el = "Charm, Serpentine",
 		en = "Charm, Serpentine",
-		-- es = "Charm, Serpentine",
+		es = "Talismanes Serpentinos",
 		-- fr = "Charm, Serpentine",
 		-- it = "Charm, Serpentine",
 		-- ja = "Charm, Serpentine",
@@ -21,7 +21,7 @@ CosmeticsAPI.RegisterCosmetic({
 		-- de = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
 		-- el = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
 		en = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
-		-- es = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
+		es = "{$Keywords.CosmeticAltAdd}. Adornos discretos para las salidas hacia el Inframundo y la superficie.",
 		-- fr = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
 		-- it = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
 		-- ja = "{$Keywords.CosmeticAltAdd}: Grounded embellishment to the warded gateways leading both above and below.",
@@ -39,7 +39,8 @@ CosmeticsAPI.RegisterCosmetic({
 		-- el = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		en =
 		"Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
-		-- es = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
+		es =
+		"Los Dracones Terrestres por lo general son confundidos como enemigos de Los Ocultos, pero, al acercarse a ellos con cuidado, revelan su naturaleza sensible.",
 		-- fr = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		-- it = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		-- ja = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
