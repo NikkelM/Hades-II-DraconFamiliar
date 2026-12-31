@@ -4,7 +4,7 @@ CosmeticsAPI.RegisterCosmetic({
 		-- de = "Charm, Serpentine",
 		-- el = "Charm, Serpentine",
 		en = "Charm, Serpentine",
-		es = "Talismanes Serpentinos",
+		es = "Talismanes serpentinos",
 		-- fr = "Charm, Serpentine",
 		-- it = "Charm, Serpentine",
 		-- ja = "Charm, Serpentine",
@@ -40,7 +40,7 @@ CosmeticsAPI.RegisterCosmetic({
 		en =
 		"Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		es =
-		"Los Dracones Terrestres por lo general son confundidos como enemigos de Los Ocultos, pero, al acercarse a ellos con cuidado, revelan su naturaleza sensible.",
+		"Los dracones terrestres por lo general son confundidos como enemigos de Los Ocultos, pero, al acercarse a ellos con cuidado, revelan su naturaleza sensible.",
 		-- fr = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		-- it = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
 		-- ja = "Land-Dracons are often misunderstood as being enemies of the Unseen, but once approached with care reveal their sensitive nature.",
